@@ -1,0 +1,1600 @@
+{
+  "exportedAt": "2026-07-06T14:43:03.478Z",
+  "recordCount": 93,
+  "records": [
+    {
+      "tick": 0,
+      "type": "PM",
+      "event": "GAME_STARTED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "seed": 1337,
+        "gridSize": "56x36",
+        "era": "Ancient Era"
+      },
+      "id": 1,
+      "ts": 1783348946817
+    },
+    {
+      "tick": 10,
+      "type": "SUPPLY_CHAIN",
+      "event": "STOCKOUT",
+      "actor": "SYSTEM",
+      "metrics": {
+        "settlementId": 19,
+        "population": 9,
+        "demanded": "berries|food"
+      },
+      "id": 2,
+      "ts": 1783348947112
+    },
+    {
+      "tick": 13,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 12,
+        "revenue": 10,
+        "inventorySource": 6,
+        "inventoryDest": 5,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0
+      },
+      "id": 3,
+      "ts": 1783348947178
+    },
+    {
+      "tick": 13,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 12,
+        "revenue": 10,
+        "inventorySource": 1,
+        "inventoryDest": 10,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0
+      },
+      "id": 4,
+      "ts": 1783348947183
+    },
+    {
+      "tick": 27,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 13,
+        "revenue": 10,
+        "inventorySource": 0,
+        "inventoryDest": 14,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0
+      },
+      "id": 5,
+      "ts": 1783348947546
+    },
+    {
+      "tick": 35,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 14,
+        "revenue": 10,
+        "inventorySource": 11,
+        "inventoryDest": 18,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0
+      },
+      "id": 6,
+      "ts": 1783348947734
+    },
+    {
+      "tick": 43,
+      "type": "SUPPLY_CHAIN",
+      "event": "GOODS_RECEIVED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 3,
+        "leadTime": 15,
+        "destNode": "hut",
+        "inventoryDest": 3
+      },
+      "id": 7,
+      "ts": 1783348947945
+    },
+    {
+      "tick": 51,
+      "type": "SUPPLY_CHAIN",
+      "event": "GOODS_RECEIVED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 2,
+        "leadTime": 15,
+        "destNode": "hut",
+        "inventoryDest": 3
+      },
+      "id": 8,
+      "ts": 1783348948128
+    },
+    {
+      "tick": 54,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "food",
+        "qty": 1,
+        "leadTime": 2,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 1,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0
+      },
+      "id": 9,
+      "ts": 1783348948198
+    },
+    {
+      "tick": 61,
+      "type": "SUPPLY_CHAIN",
+      "event": "GOODS_RECEIVED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 3,
+        "leadTime": 17,
+        "destNode": "hut",
+        "inventoryDest": 5
+      },
+      "id": 10,
+      "ts": 1783348948393
+    },
+    {
+      "tick": 64,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "food",
+        "qty": 1,
+        "leadTime": 2,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 2,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0
+      },
+      "id": 11,
+      "ts": 1783348948461
+    },
+    {
+      "tick": 68,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "food",
+        "qty": 1,
+        "leadTime": 3,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 3,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0
+      },
+      "id": 12,
+      "ts": 1783348948560
+    },
+    {
+      "tick": 74,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "food",
+        "qty": 1,
+        "leadTime": 3,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 4,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0
+      },
+      "id": 13,
+      "ts": 1783348948695
+    },
+    {
+      "tick": 76,
+      "type": "SUPPLY_CHAIN",
+      "event": "GOODS_RECEIVED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 21,
+        "destNode": "hut",
+        "inventoryDest": 8
+      },
+      "id": 14,
+      "ts": 1783348948761
+    },
+    {
+      "tick": 80,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "food",
+        "qty": 1,
+        "leadTime": 2,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 5,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0
+      },
+      "id": 15,
+      "ts": 1783348948855
+    },
+    {
+      "tick": 88,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "food",
+        "qty": 1,
+        "leadTime": 3,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 6,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0
+      },
+      "id": 16,
+      "ts": 1783348949055
+    },
+    {
+      "tick": 90,
+      "type": "SUPPLY_CHAIN",
+      "event": "GOODS_RECEIVED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 15,
+        "destNode": "hut",
+        "inventoryDest": 11
+      },
+      "id": 17,
+      "ts": 1783348949094
+    },
+    {
+      "tick": 94,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "food",
+        "qty": 1,
+        "leadTime": 2,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 7,
+        "capacityUtilization": 0.5,
+        "bullwhipVariance": 0
+      },
+      "id": 18,
+      "ts": 1783348949229
+    },
+    {
+      "tick": 100,
+      "type": "SUPPLY_CHAIN",
+      "event": "ECON_SNAPSHOT",
+      "actor": "SYSTEM",
+      "metrics": {
+        "population": 15,
+        "treasury": 678,
+        "avgLeadTime": 6.2,
+        "capacityUtilization": 0.5,
+        "bullwhipVariance": 0,
+        "deliveredValue": 82
+      },
+      "id": 19,
+      "ts": 1783348949350
+    },
+    {
+      "tick": 102,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "food",
+        "qty": 1,
+        "leadTime": 3,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 8,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0
+      },
+      "id": 20,
+      "ts": 1783348949426
+    },
+    {
+      "tick": 116,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 13,
+        "revenue": 10,
+        "inventorySource": 4,
+        "inventoryDest": 14,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0
+      },
+      "id": 21,
+      "ts": 1783348949763
+    },
+    {
+      "tick": 116,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 4,
+        "leadTime": 15,
+        "revenue": 8,
+        "inventorySource": 0,
+        "inventoryDest": 18,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0
+      },
+      "id": 22,
+      "ts": 1783348949764
+    },
+    {
+      "tick": 120,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "food",
+        "qty": 2,
+        "leadTime": 3,
+        "revenue": 12,
+        "inventorySource": 0,
+        "inventoryDest": 10,
+        "capacityUtilization": 0.5,
+        "bullwhipVariance": 0
+      },
+      "id": 23,
+      "ts": 1783348949844
+    },
+    {
+      "tick": 122,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "food",
+        "qty": 1,
+        "leadTime": 2,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 11,
+        "capacityUtilization": 0.5,
+        "bullwhipVariance": 0
+      },
+      "id": 24,
+      "ts": 1783348949911
+    },
+    {
+      "tick": 130,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "food",
+        "qty": 1,
+        "leadTime": 3,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 12,
+        "capacityUtilization": 0.5,
+        "bullwhipVariance": 0
+      },
+      "id": 25,
+      "ts": 1783348950133
+    },
+    {
+      "tick": 157,
+      "type": "SUPPLY_CHAIN",
+      "event": "GOODS_RECEIVED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 15,
+        "destNode": "hut",
+        "inventoryDest": 6
+      },
+      "id": 26,
+      "ts": 1783348952605
+    },
+    {
+      "tick": 160,
+      "type": "SUPPLY_CHAIN",
+      "event": "GOODS_RECEIVED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 17,
+        "destNode": "hut",
+        "inventoryDest": 11
+      },
+      "id": 27,
+      "ts": 1783348952606
+    },
+    {
+      "tick": 173,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 4,
+        "leadTime": 15,
+        "revenue": 8,
+        "inventorySource": 0,
+        "inventoryDest": 10,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0
+      },
+      "id": 28,
+      "ts": 1783348952887
+    },
+    {
+      "tick": 176,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 1,
+        "leadTime": 15,
+        "revenue": 2,
+        "inventorySource": 0,
+        "inventoryDest": 11,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0
+      },
+      "id": 29,
+      "ts": 1783348952950
+    },
+    {
+      "tick": 187,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 3,
+        "leadTime": 13,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 12,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0
+      },
+      "id": 30,
+      "ts": 1783348953245
+    },
+    {
+      "tick": 191,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 1,
+        "leadTime": 7,
+        "revenue": 2,
+        "inventorySource": 0,
+        "inventoryDest": 11,
+        "capacityUtilization": 0.5,
+        "bullwhipVariance": 0
+      },
+      "id": 31,
+      "ts": 1783348953345
+    },
+    {
+      "tick": 200,
+      "type": "SUPPLY_CHAIN",
+      "event": "ECON_SNAPSHOT",
+      "actor": "SYSTEM",
+      "metrics": {
+        "population": 19,
+        "treasury": 740,
+        "avgLeadTime": 7.5,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.04,
+        "deliveredValue": 148
+      },
+      "id": 32,
+      "ts": 1783348953576
+    },
+    {
+      "tick": 204,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 3,
+        "leadTime": 13,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 12,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.04
+      },
+      "id": 33,
+      "ts": 1783348953679
+    },
+    {
+      "tick": 213,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 14,
+        "revenue": 10,
+        "inventorySource": 20,
+        "inventoryDest": 15,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.04
+      },
+      "id": 34,
+      "ts": 1783348953879
+    },
+    {
+      "tick": 224,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 13,
+        "revenue": 10,
+        "inventorySource": 0,
+        "inventoryDest": 18,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.04
+      },
+      "id": 35,
+      "ts": 1783348954175
+    },
+    {
+      "tick": 229,
+      "type": "SUPPLY_CHAIN",
+      "event": "GOODS_RECEIVED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 1,
+        "leadTime": 15,
+        "destNode": "hut",
+        "inventoryDest": 2
+      },
+      "id": 36,
+      "ts": 1783348954308
+    },
+    {
+      "tick": 240,
+      "type": "SUPPLY_CHAIN",
+      "event": "GOODS_RECEIVED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 2,
+        "leadTime": 15,
+        "destNode": "hut",
+        "inventoryDest": 2
+      },
+      "id": 37,
+      "ts": 1783348954565
+    },
+    {
+      "tick": 247,
+      "type": "SUPPLY_CHAIN",
+      "event": "GOODS_RECEIVED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 2,
+        "leadTime": 17,
+        "destNode": "hut",
+        "inventoryDest": 3
+      },
+      "id": 38,
+      "ts": 1783348954728
+    },
+    {
+      "tick": 258,
+      "type": "SUPPLY_CHAIN",
+      "event": "GOODS_RECEIVED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 3,
+        "leadTime": 17,
+        "destNode": "hut",
+        "inventoryDest": 5
+      },
+      "id": 39,
+      "ts": 1783348955026
+    },
+    {
+      "tick": 265,
+      "type": "SUPPLY_CHAIN",
+      "event": "GOODS_RECEIVED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 2,
+        "leadTime": 17,
+        "destNode": "hut",
+        "inventoryDest": 6
+      },
+      "id": 40,
+      "ts": 1783348955191
+    },
+    {
+      "tick": 276,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 3,
+        "leadTime": 15,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 11,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.04
+      },
+      "id": 41,
+      "ts": 1783348955457
+    },
+    {
+      "tick": 281,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 1,
+        "leadTime": 15,
+        "revenue": 2,
+        "inventorySource": 0,
+        "inventoryDest": 10,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.04
+      },
+      "id": 42,
+      "ts": 1783348955586
+    },
+    {
+      "tick": 290,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 2,
+        "leadTime": 13,
+        "revenue": 4,
+        "inventorySource": 0,
+        "inventoryDest": 12,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.04
+      },
+      "id": 43,
+      "ts": 1783348955829
+    },
+    {
+      "tick": 295,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 2,
+        "leadTime": 13,
+        "revenue": 4,
+        "inventorySource": 0,
+        "inventoryDest": 12,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.04
+      },
+      "id": 44,
+      "ts": 1783348955923
+    },
+    {
+      "tick": 300,
+      "type": "SUPPLY_CHAIN",
+      "event": "ECON_SNAPSHOT",
+      "actor": "SYSTEM",
+      "metrics": {
+        "population": 25,
+        "treasury": 778,
+        "avgLeadTime": 9,
+        "capacityUtilization": 0.5,
+        "bullwhipVariance": 1.24,
+        "deliveredValue": 190
+      },
+      "id": 45,
+      "ts": 1783348956060
+    },
+    {
+      "tick": 312,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 21,
+        "revenue": 10,
+        "inventorySource": 20,
+        "inventoryDest": 12,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 1.24
+      },
+      "id": 46,
+      "ts": 1783348956347
+    },
+    {
+      "tick": 314,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 4,
+        "leadTime": 13,
+        "revenue": 8,
+        "inventorySource": 0,
+        "inventoryDest": 16,
+        "capacityUtilization": 0.5,
+        "bullwhipVariance": 1.24
+      },
+      "id": 47,
+      "ts": 1783348956413
+    },
+    {
+      "tick": 344,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 13,
+        "revenue": 10,
+        "inventorySource": 3,
+        "inventoryDest": 12,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 1.24
+      },
+      "id": 48,
+      "ts": 1783348957172
+    },
+    {
+      "tick": 345,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 3,
+        "leadTime": 13,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 15,
+        "capacityUtilization": 0.5,
+        "bullwhipVariance": 1.24
+      },
+      "id": 49,
+      "ts": 1783348957173
+    },
+    {
+      "tick": 374,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 13,
+        "revenue": 10,
+        "inventorySource": 2,
+        "inventoryDest": 11,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 1.24
+      },
+      "id": 50,
+      "ts": 1783348957897
+    },
+    {
+      "tick": 375,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 3,
+        "leadTime": 13,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 14,
+        "capacityUtilization": 0.5,
+        "bullwhipVariance": 1.24
+      },
+      "id": 51,
+      "ts": 1783348957937
+    },
+    {
+      "tick": 388,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 3,
+        "leadTime": 13,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 14,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 1.24
+      },
+      "id": 52,
+      "ts": 1783348958269
+    },
+    {
+      "tick": 394,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 1,
+        "leadTime": 13,
+        "revenue": 2,
+        "inventorySource": 0,
+        "inventoryDest": 12,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 1.24
+      },
+      "id": 53,
+      "ts": 1783348958424
+    },
+    {
+      "tick": 400,
+      "type": "SUPPLY_CHAIN",
+      "event": "ECON_SNAPSHOT",
+      "actor": "SYSTEM",
+      "metrics": {
+        "population": 29,
+        "treasury": 832,
+        "avgLeadTime": 10.3,
+        "capacityUtilization": 0.5,
+        "bullwhipVariance": 0.48,
+        "deliveredValue": 248
+      },
+      "id": 54,
+      "ts": 1783348958558
+    },
+    {
+      "tick": 404,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 3,
+        "leadTime": 13,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 12,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.48
+      },
+      "id": 55,
+      "ts": 1783348958657
+    },
+    {
+      "tick": 414,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 2,
+        "leadTime": 13,
+        "revenue": 4,
+        "inventorySource": 0,
+        "inventoryDest": 11,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.48
+      },
+      "id": 56,
+      "ts": 1783348959121
+    },
+    {
+      "tick": 424,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 3,
+        "leadTime": 13,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 11,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.48
+      },
+      "id": 57,
+      "ts": 1783348960145
+    },
+    {
+      "tick": 428,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 1,
+        "leadTime": 13,
+        "revenue": 2,
+        "inventorySource": 0,
+        "inventoryDest": 12,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.48
+      },
+      "id": 58,
+      "ts": 1783348960537
+    },
+    {
+      "tick": 438,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 2,
+        "leadTime": 13,
+        "revenue": 4,
+        "inventorySource": 0,
+        "inventoryDest": 11,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.48
+      },
+      "id": 59,
+      "ts": 1783348961536
+    },
+    {
+      "tick": 444,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 2,
+        "leadTime": 13,
+        "revenue": 4,
+        "inventorySource": 0,
+        "inventoryDest": 10,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.48
+      },
+      "id": 60,
+      "ts": 1783348962120
+    },
+    {
+      "tick": 458,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 3,
+        "leadTime": 13,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 10,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.48
+      },
+      "id": 61,
+      "ts": 1783348963544
+    },
+    {
+      "tick": 460,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 21,
+        "revenue": 10,
+        "inventorySource": 20,
+        "inventoryDest": 15,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.48
+      },
+      "id": 62,
+      "ts": 1783348963741
+    },
+    {
+      "tick": 472,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 4,
+        "leadTime": 13,
+        "revenue": 8,
+        "inventorySource": 0,
+        "inventoryDest": 13,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.48
+      },
+      "id": 63,
+      "ts": 1783348964935
+    },
+    {
+      "tick": 484,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 3,
+        "leadTime": 13,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 13,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.48
+      },
+      "id": 64,
+      "ts": 1783348966120
+    },
+    {
+      "tick": 491,
+      "type": "PM",
+      "event": "HIRE_WORKER",
+      "actor": "HUMAN",
+      "metrics": {
+        "initialCost": 20,
+        "position": "9,9",
+        "workforce": 3
+      },
+      "id": 65,
+      "ts": 1783348966933
+    },
+    {
+      "tick": 494,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 2,
+        "leadTime": 13,
+        "revenue": 4,
+        "inventorySource": 0,
+        "inventoryDest": 11,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.48
+      },
+      "id": 66,
+      "ts": 1783348967138
+    },
+    {
+      "tick": 500,
+      "type": "SUPPLY_CHAIN",
+      "event": "ECON_SNAPSHOT",
+      "actor": "SYSTEM",
+      "metrics": {
+        "population": 37,
+        "treasury": 868,
+        "avgLeadTime": 13.6,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.38,
+        "deliveredValue": 308
+      },
+      "id": 67,
+      "ts": 1783348967737
+    },
+    {
+      "tick": 500,
+      "type": "PM",
+      "event": "HIRE_WORKER",
+      "actor": "HUMAN",
+      "metrics": {
+        "initialCost": 20,
+        "position": "8,11",
+        "workforce": 4
+      },
+      "id": 68,
+      "ts": 1783348967788
+    },
+    {
+      "tick": 504,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 3,
+        "leadTime": 13,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 10,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.38
+      },
+      "id": 69,
+      "ts": 1783348968126
+    },
+    {
+      "tick": 508,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 1,
+        "leadTime": 13,
+        "revenue": 2,
+        "inventorySource": 0,
+        "inventoryDest": 11,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.38
+      },
+      "id": 70,
+      "ts": 1783348968527
+    },
+    {
+      "tick": 509,
+      "type": "PM",
+      "event": "HIRE_WORKER",
+      "actor": "HUMAN",
+      "metrics": {
+        "initialCost": 20,
+        "position": "3,8",
+        "workforce": 5
+      },
+      "id": 71,
+      "ts": 1783348968678
+    },
+    {
+      "tick": 517,
+      "type": "PM",
+      "event": "HIRE_WORKER",
+      "actor": "HUMAN",
+      "metrics": {
+        "initialCost": 20,
+        "position": "7,14",
+        "workforce": 6
+      },
+      "id": 72,
+      "ts": 1783348969436
+    },
+    {
+      "tick": 518,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 2,
+        "leadTime": 13,
+        "revenue": 4,
+        "inventorySource": 0,
+        "inventoryDest": 9,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.38
+      },
+      "id": 73,
+      "ts": 1783348969519
+    },
+    {
+      "tick": 519,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 27,
+        "revenue": 10,
+        "inventorySource": 20,
+        "inventoryDest": 14,
+        "capacityUtilization": 0.83,
+        "bullwhipVariance": 0.38
+      },
+      "id": 74,
+      "ts": 1783348969620
+    },
+    {
+      "tick": 522,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 1,
+        "leadTime": 13,
+        "revenue": 2,
+        "inventorySource": 0,
+        "inventoryDest": 11,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.38
+      },
+      "id": 75,
+      "ts": 1783348969942
+    },
+    {
+      "tick": 527,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 26,
+        "revenue": 10,
+        "inventorySource": 17,
+        "inventoryDest": 16,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.38
+      },
+      "id": 76,
+      "ts": 1783348970438
+    },
+    {
+      "tick": 532,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 3,
+        "leadTime": 13,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 15,
+        "capacityUtilization": 0.67,
+        "bullwhipVariance": 0.38
+      },
+      "id": 77,
+      "ts": 1783348970938
+    },
+    {
+      "tick": 536,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 1,
+        "leadTime": 13,
+        "revenue": 2,
+        "inventorySource": 0,
+        "inventoryDest": 16,
+        "capacityUtilization": 0.5,
+        "bullwhipVariance": 0.38
+      },
+      "id": 78,
+      "ts": 1783348971338
+    },
+    {
+      "tick": 542,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 1,
+        "leadTime": 24,
+        "revenue": 2,
+        "inventorySource": 0,
+        "inventoryDest": 13,
+        "capacityUtilization": 0.33,
+        "bullwhipVariance": 0.38
+      },
+      "id": 79,
+      "ts": 1783348971927
+    },
+    {
+      "tick": 544,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 34,
+        "revenue": 10,
+        "inventorySource": 16,
+        "inventoryDest": 18,
+        "capacityUtilization": 0.17,
+        "bullwhipVariance": 0.38
+      },
+      "id": 80,
+      "ts": 1783348972122
+    },
+    {
+      "tick": 570,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 7,
+        "revenue": 10,
+        "inventorySource": 2,
+        "inventoryDest": 15,
+        "capacityUtilization": 1,
+        "bullwhipVariance": 0.38
+      },
+      "id": 81,
+      "ts": 1783348974731
+    },
+    {
+      "tick": 574,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 3,
+        "leadTime": 13,
+        "revenue": 6,
+        "inventorySource": 0,
+        "inventoryDest": 14,
+        "capacityUtilization": 0.83,
+        "bullwhipVariance": 0.38
+      },
+      "id": 82,
+      "ts": 1783348975125
+    },
+    {
+      "tick": 575,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 1,
+        "leadTime": 13,
+        "revenue": 2,
+        "inventorySource": 0,
+        "inventoryDest": 15,
+        "capacityUtilization": 0.83,
+        "bullwhipVariance": 0.38
+      },
+      "id": 83,
+      "ts": 1783348975224
+    },
+    {
+      "tick": 579,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 1,
+        "leadTime": 7,
+        "revenue": 2,
+        "inventorySource": 0,
+        "inventoryDest": 16,
+        "capacityUtilization": 0.67,
+        "bullwhipVariance": 0.38
+      },
+      "id": 84,
+      "ts": 1783348975617
+    },
+    {
+      "tick": 587,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 14,
+        "revenue": 10,
+        "inventorySource": 20,
+        "inventoryDest": 17,
+        "capacityUtilization": 0.5,
+        "bullwhipVariance": 0.38
+      },
+      "id": 85,
+      "ts": 1783348976420
+    },
+    {
+      "tick": 588,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 14,
+        "revenue": 10,
+        "inventorySource": 15,
+        "inventoryDest": 22,
+        "capacityUtilization": 0.33,
+        "bullwhipVariance": 0.38
+      },
+      "id": 86,
+      "ts": 1783348976541
+    },
+    {
+      "tick": 592,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "berries",
+        "qty": 5,
+        "leadTime": 21,
+        "revenue": 10,
+        "inventorySource": 11,
+        "inventoryDest": 23,
+        "capacityUtilization": 0.17,
+        "bullwhipVariance": 0.38
+      },
+      "id": 87,
+      "ts": 1783348976937
+    },
+    {
+      "tick": 600,
+      "type": "SUPPLY_CHAIN",
+      "event": "ECON_SNAPSHOT",
+      "actor": "SYSTEM",
+      "metrics": {
+        "population": 42,
+        "treasury": 900,
+        "avgLeadTime": 15.2,
+        "capacityUtilization": 0,
+        "bullwhipVariance": 1.41,
+        "deliveredValue": 412
+      },
+      "id": 88,
+      "ts": 1783348977729
+    },
+    {
+      "tick": 600,
+      "type": "PM",
+      "event": "ERA_TRANSITION",
+      "actor": "SYSTEM",
+      "metrics": {
+        "fromEra": "Ancient Era",
+        "toEra": "Medieval Era",
+        "population": 42,
+        "deliveredValue": 412,
+        "treasury": 900,
+        "newDemands": "food|bread"
+      },
+      "id": 89,
+      "ts": 1783348977730
+    },
+    {
+      "tick": 614,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "food",
+        "qty": 5,
+        "leadTime": 3,
+        "revenue": 30,
+        "inventorySource": 15,
+        "inventoryDest": 13,
+        "capacityUtilization": 0.5,
+        "bullwhipVariance": 1.41
+      },
+      "id": 90,
+      "ts": 1783348979118
+    },
+    {
+      "tick": 615,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "food",
+        "qty": 5,
+        "leadTime": 3,
+        "revenue": 30,
+        "inventorySource": 10,
+        "inventoryDest": 18,
+        "capacityUtilization": 0.5,
+        "bullwhipVariance": 1.41
+      },
+      "id": 91,
+      "ts": 1783348979221
+    },
+    {
+      "tick": 616,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "food",
+        "qty": 5,
+        "leadTime": 3,
+        "revenue": 30,
+        "inventorySource": 5,
+        "inventoryDest": 23,
+        "capacityUtilization": 0.33,
+        "bullwhipVariance": 1.41
+      },
+      "id": 92,
+      "ts": 1783348979320
+    },
+    {
+      "tick": 617,
+      "type": "SUPPLY_CHAIN",
+      "event": "TRANSPORT_COMPLETED",
+      "actor": "SYSTEM",
+      "metrics": {
+        "resource": "food",
+        "qty": 5,
+        "leadTime": 3,
+        "revenue": 30,
+        "inventorySource": 0,
+        "inventoryDest": 28,
+        "capacityUtilization": 0.17,
+        "bullwhipVariance": 1.41
+      },
+      "id": 93,
+      "ts": 1783348979415
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economic Evolution — The Supply Chain Game of Life</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="topbar">
+  <div id="era-banner">
+    <span id="era-name">Ancient Era</span>
+    <span id="tick-label">tick 0</span>
+    <span id="era-objective"></span>
+  </div>
+  <div id="kpis">
+    <div class="kpi"><label>Treasury</label><span id="kpi-treasury">0</span></div>
+    <div class="kpi"><label>Population</label><span id="kpi-population">0</span></div>
+    <div class="kpi"><label>Delivered Value</label><span id="kpi-delivered">0</span></div>
+    <div class="kpi"><label>Avg Lead Time</label><span id="kpi-leadtime">–</span></div>
+    <div class="kpi"><label>Utilization</label><span id="kpi-util">–</span></div>
+    <div class="kpi"><label>Bullwhip</label><span id="kpi-bullwhip">–</span></div>
+  </div>
+  <div id="controls">
+    <div id="mode-switch">
+      <button data-mode="MANUAL" class="active">Manual</button>
+      <button data-mode="HYBRID">Hybrid</button>
+      <button data-mode="AGENTIC">Agentic</button>
+    </div>
+    <input id="gen-count" type="number" min="1" max="200" value="15" title="Generations to simulate">
+    <button id="btn-run-gens" title="Run evolutionary AI for N generations">Run Generations</button>
+    <select id="speed" title="Simulation speed">
+      <option value="1">×1</option>
+      <option value="4" selected>×4</option>
+      <option value="16">×16</option>
+    </select>
+    <button id="btn-pause">Pause</button>
+    <button id="btn-export-json" title="Export full telemetry log as JSON">JSON</button>
+    <button id="btn-export-csv" title="Export full telemetry log as CSV">CSV</button>
+  </div>
+</header>
+<main>
+  <aside id="toolbar"></aside>
+  <section id="canvas-wrap">
+    <canvas id="game"></canvas>
+    <div id="evo-progress" class="hidden">
+      <div id="evo-bar"></div>
+      <span id="evo-label"></span>
+    </div>
+    <div id="status-msg"></div>
+  </section>
+  <div id="info-modal" class="hidden">
+    <div id="info-modal-box">
+      <h2 id="info-title"></h2>
+      <div id="info-cost"></div>
+      <div id="info-body"></div>
+      <div id="info-actions">
+        <button id="info-cancel">Cancel</button>
+        <button id="info-accept" class="accent">Place on Map</button>
+      </div>
+    </div>
+  </div>
+  <aside id="log-panel">
+    <div id="log-header">
+      <h2>Telemetry</h2>
+      <div id="log-filters">
+        <button data-filter="ALL" class="active">All</button>
+        <button data-filter="PM">PM</button>
+        <button data-filter="SUPPLY_CHAIN">Supply Chain</button>
+      </div>
+    </div>
+    <div id="log-list"></div>
+  </aside>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
